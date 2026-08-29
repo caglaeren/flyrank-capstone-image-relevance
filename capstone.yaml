@@ -1,0 +1,12 @@
+name: flyrank-capstone-image-relevance
+version: "1.0.0"
+run: "uvicorn app.main:app --host 0.0.0.0 --port 8000"
+seed: "python -m app.workers.main && python -m app.workers.seed_posts"
+test: "pytest"
+base_url: "http://localhost:8000"
+endpoints:
+  - GET /posts/{post_id}/images
+  - POST /review/approve
+  - POST /review/reject
+  - GET /review
+  - GET /review/{suggestion_id}

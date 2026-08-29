@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.0
+numpy>=1.26
+ollama>=0.1.7
+pytest>=8.0
+python-dotenv>=1.0

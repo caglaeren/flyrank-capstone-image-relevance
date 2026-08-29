@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+venv/
+.pytest_cache/
+image_matching.db
+.DS_Store

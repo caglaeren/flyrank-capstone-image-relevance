@@ -1,0 +1,77 @@
+[
+  {
+    "post_id": "coyote_easy",
+    "title": "The Adaptable Coyote",
+    "content": "Coyotes are highly adaptable urban predators known for their distinctive yips and howls at night. Unlike larger wild canids, they often hunt alone or in loose pairs, catching small rodents and rabbits. They can thrive in almost any environment, from desert lands to busy city parks."
+  },
+  {
+    "post_id": "coyote_trap",
+    "title": "Differentiating Wild Canids",
+    "content": "Many people confuse the golden jackal with the North American coyote. While both belong to the canid family and share a slender build, their territorial footprints and genetic history are completely separate."
+  },
+  {
+    "post_id": "dog_easy",
+    "title": "Understanding Canine Body Language",
+    "content": "Domestic dogs communicate primarily through body posture, tail wagging, and barking. Whether it is a golden retriever or a German shepherd, understanding your pet's vocalizations helps build a stronger bond between humans and their domesticated companions."
+  },
+  {
+    "post_id": "dog_trap",
+    "title": "The Dingoes of Australia",
+    "content": "The dingo is a free-roaming wild canine found mainly in Australia. Though they look exactly like domestic dogs, they are apex predators that cannot be kept as household pets and hunt native wildlife instead."
+  },
+  {
+    "post_id": "fox_medium",
+    "title": "The Cunning Vulpes Vulpes",
+    "content": "The red fox is a small, nocturnal mammal famous for its beautiful orange fur and bushy tail. These clever animals are solitary hunters that use their incredible hearing to detect prey moving beneath the winter snow."
+  },
+  {
+    "post_id": "fox_trap",
+    "title": "Small Desert Mammals",
+    "content": "The fennec fox is famous for its massive ears that dissipate heat in the Sahara. It is a completely different species from the large North American red fox, adapted specifically for extreme desert survival."
+  },
+  {
+    "post_id": "mismatch_test_trap",
+    "title": "The Wild Wolves of Alaska",
+    "content": "Red foxes are small, vibrant orange mammals known for their bushy tails, sharp ears, and clever hunting habits. The red fox thrives in diverse ecosystems across the globe, from snowy tundra to suburban parks. A fox relies on its exceptional hearing to locate small rodents moving beneath thick snow layers before executing a precise pounce."
+  },
+  {
+    "post_id": "deer_easy",
+    "title": "Forest Herbivores and Antlers",
+    "content": "White-tailed deer are graceful herbivores common in deep woodlands. During the autumn season, male deer, known as bucks, grow large antlers to compete for territory. They are extremely cautious creatures that sprint at the slightest sound of danger."
+  },
+  {
+    "post_id": "deer_trap",
+    "title": "The Mountain Moose",
+    "content": "The Alaskan moose is the largest member of the deer family. Standing over six feet tall, these solitary giants prefer subarctic swamps and are known to be highly aggressive when cornered, unlike smaller forest cervids."
+  },
+  {
+    "post_id": "bear_easy",
+    "title": "Hibernation Cycles of Ursids",
+    "content": "Grizzly bears spend the entire autumn consuming massive amounts of salmon and berries to gain weight. This fat storage is critical for their winter hibernation, during which their heart rate drops significantly to conserve energy inside the den."
+  },
+  {
+    "post_id": "bear_trap",
+    "title": "The Giant Panda Diet",
+    "content": "Although classified as a bear, the giant panda survives almost exclusively on a diet of bamboo. They lack the predatory instincts of brown bears or polar bears and spend up to twelve hours a day chewing green stalks."
+  },
+  {
+    "post_id": "wolf_easy",
+    "title": "The Apex Predators of the North",
+    "content": "Gray wolves are incredible apex predators that inhabit vast forest and tundra ecosystems. They live, travel, and hunt in highly organized family groups known as packs. Communication within the pack is vital, and their iconic howls can be heard from miles away across the wilderness."
+  },
+  {
+    "post_id": "wolf_medium",
+    "title": "Understanding Canis Lupus Social Dynamics",
+    "content": "Research into lupine behavior shows that these wild canines possess a strict social structure. Led by a dominant alpha pair, every individual plays a specific role in maintaining pack harmony and raising new pups. Submissive postures and scent marking are key tools used to resolve internal conflicts without violence."
+  },
+  {
+    "post_id": "leopard_no_match",
+    "title": "The Elusive Leopard",
+    "content": "The leopard is a solitary and secretive big cat found across Africa and Asia. Known for its rosette-patterned coat, the leopard is an exceptional climber and often drags its prey up into tree branches to keep it safe from other predators."
+  },
+  {
+    "post_id": "wolf_trap",
+    "title": "The Lone Gray Wolf of the Forest",
+    "content": "Coyotes and jackals are opportunistic scavengers that thrive near human settlements. Unlike pack animals, these small wild canines often search for food alone in open grasslands and urban edges, relying on discarded scraps and small rodents."
+  }
+]
